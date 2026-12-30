@@ -116,7 +116,7 @@ Private
 
 Public
 
-- [gPhone Gravity Meter Data Parser](https://github.com/tstenborg/gphone-r-parser) | R: A data parser for the gPhone 74 gravity meter.
+- [gPhone Gravity Meter Data Parser](https://github.com/tstenborg/gphone-r-parser) | R: A data parser for the gPhone gravity meter.
 - [Soil Spectral Inference with Julia](https://github.com/tstenborg/julia-soilspec) | Julia: A Julia version of the R soilspec package (tools for soil spectral inference). Work in progress.
 
 Private
